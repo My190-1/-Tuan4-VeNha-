@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hover Style #7 - Hiệu ứng xoay giữ nền</title>
+<style>
+body {
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+/* Khung ảnh */
+.view {
+  width: 300px;
+  height: 200px;
+  margin: 40px;
+  float: left;
+  border: 5px solid #fff;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+
+/* Ảnh người mẫu */
+.view-seventh img {
+  width: 100%;
+  height: 100%;
+  transition: all 0.6s ease-out;
+  opacity: 1;
+  transform-origin: center;
+}
+
+/* Lớp phủ */
+.view-seventh .mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(77, 44, 35, 0.5);
+  opacity: 0;
+  transform: rotate(0deg) scale(1);
+  transition: all 0.6s ease-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Tiêu đề */
+.view-seventh h2 {
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+  margin: 0 0 10px;
+  font-size: 18px;
+  padding: 10px;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Đoạn mô tả */
+.view-seventh p {
+  color: #fff;
+  font-size: 14px;
+  width: 80%;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Nút */
+.view-seventh a.info {
+  display: inline-block;
+  text-decoration: none;
+  padding: 8px 15px;
+  background: #000;
+  color: #fff;
+  margin-top: 10px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Khi hover */
+.view-seventh:hover img {
+  transform: rotate(720deg) scale(1); /* vẫn xoay nhưng không biến mất */
+  opacity: 1; /* giữ lại hình nền */
+}
+
+.view-seventh:hover .mask {
+  opacity: 1;
+  transform: rotate(720deg) scale(1); /* xoay cùng chiều */
+  transition-delay: 0.2s;
+}
+
+.view-seventh:hover h2 {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.4s;
+}
+
+.view-seventh:hover p {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.6s;
+}
+
+.view-seventh:hover a.info {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.8s;
+}
+</style>
+</head>
+<body>
+
+<div class="view view-seventh">
+  <img src= "./img/hinh2.webp" alt="">
+  <div class="mask">
+    <h2>Hover Style #1</h2>
+    <p>A wonderful serenity has taken possession of my entire soul, like these sweet mornings of spring which I enjoy with my whole heart.</p>
+    <a href="#" class="info">Read More</a>
+  </div>
+</div>
+
+</body>
+</html>

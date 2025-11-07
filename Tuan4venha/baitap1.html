@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hiệu ứng hover - Khoa CNTTKD</title>
+  <style>
+    .khoa {
+      background-color: blue; /* Màu nền ban đầu */
+      color: white;            /* Màu chữ */
+      font-size: 20px;         /* Font ban đầu */
+      display: inline-block;   /* Để có thể transform */
+      padding: 10px 20px;
+      transition: all 0.6s ease; /* Hiệu ứng mượt */
+      transform: matrix(1, 0, 0, 1, 0, 0); /* Trạng thái ban đầu */
+    }
+
+    .khoa:hover {
+      background-color: red; /* Đổi sang màu đỏ */
+      font-size: 50px;       /* Tăng kích thước font */
+      transform: matrix(1.4, -0.54, 0.54, 1.4, 0, 0); /* Biến đổi hình dạng */
+    }
+  </style>
+</head>
+<body>
+  <h1 class="khoa">Khoa CNTTKD</h1>
+</body>
+</html>

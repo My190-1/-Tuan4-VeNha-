@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hiệu ứng Animate.css - Khoa CNTTKD</title>
+  <!-- Gọi thư viện Animate.css từ CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <style>
+    body {
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .khoa {
+      background-color: blue; 
+      color: white;
+      font-size: 20px;
+      display: inline-block;
+      padding: 15px 30px;
+      border-radius: 12px;
+      transition: all 0.6s ease;
+      transform: matrix(1, 0, 0, 1, 0, 0);
+      cursor: pointer;
+    }
+
+    .khoa:hover {
+      background-color: red;
+      font-size: 50px;
+      transform: matrix(1.4, -0.54, 0.54, 1.4, 0, 0);
+      animation: bounce 1.5s infinite; /* Thêm hiệu ứng bounce từ Animate.css */
+    }
+
+    /* Một số hiệu ứng tùy chọn có thể dùng thêm */
+    .fadeIn {
+      animation: fadeIn 2s;
+    }
+
+    .pulse-hover:hover {
+      animation: pulse 1s infinite;
+    }
+
+    .rubberBand-hover:hover {
+      animation: rubberBand 1s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="khoa animate__animated animate__fadeInDown">
+    Khoa CNTTKD
+  </h1>
+
+  <br><br>
+
+  <!-- Một vài hiệu ứng yêu thích khác -->
+  <h2 class="khoa fadeIn pulse-hover" style="background-color: darkgreen;">Khoa CNTTTKD</h2>
+  <br><br>
+  <h2 class="khoa fadeIn rubberBand-hover" style="background-color: purple;">Khoa CNTTTKD</h2>
+
+</body>
+</html>
